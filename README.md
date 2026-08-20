@@ -3,9 +3,9 @@
 > **[中文化] omnigent**
 >
 > 此项目是 [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) 的中文翻译版本。
-> - 原项目 Stars: 0
-> - 主语言: 
-> - 许可证: 
+> - 原项目 Stars: 9068
+> - 主语言: Python
+> - 许可证: Apache-2.0
 > - 翻译日期: 2026-08-20
 > - 原始 README: [README_en.md](README_en.md)
 >
